@@ -18,11 +18,19 @@ dataset/
 CK+48/
 
 # ── Model artifacts ────────────────────────────────────────────────────────────
-models/weights/
-models/scalers/
 models/cache/
 models/experiments/
 models/
+!models/
+models/*
+
+# Required inference artifacts
+!models/weights/
+!models/weights/hybrid_best_model.pth
+!models/scalers/
+!models/scalers/hybrid_coordinate_scaler.pkl
+
+# Other model artifacts
 checkpoints/
 
 # ── Experiment tracking ────────────────────────────────────────────────────────
