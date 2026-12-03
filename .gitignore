@@ -1,4 +1,7 @@
-# ── Python ────────────────────────────────────────────────────────────────────
+
+# ============================================================
+# Python
+# ============================================================
 __pycache__/
 *.py[cod]
 *.pyo
@@ -8,16 +11,21 @@ dist/
 build/
 *.egg
 
-# ── Virtual environments ───────────────────────────────────────────────────────
+# Virtual environments
 venv/
 .venv/
 env/
 
-# ── Dataset (large, not versioned) ────────────────────────────────────────────
+# ============================================================
+# Datasets (large, not versioned)
+# ============================================================
 dataset/
 CK+48/
 
-# ── Model artifacts ────────────────────────────────────────────────────────────
+# ============================================================
+# Model artifacts
+# Keep only the required inference artifacts in Git.
+# ============================================================
 models/cache/
 models/experiments/
 models/
@@ -33,39 +41,125 @@ models/*
 # Other model artifacts
 checkpoints/
 
-# ── Experiment tracking ────────────────────────────────────────────────────────
+# ============================================================
+# Experiment tracking
+# ============================================================
 *.db
 *.db-shm
 *.db-wal
 
-# ── Logs ──────────────────────────────────────────────────────────────────────
+# ============================================================
+# Logs and diagnostic reports
+# ============================================================
 logs/
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
-# ── OS / IDE ──────────────────────────────────────────────────────────────────
+# ============================================================
+# Operating system and IDE
+# ============================================================
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 desktop.ini
+.vscode-test/
 
-# ── Jupyter ───────────────────────────────────────────────────────────────────
+# ============================================================
+# Jupyter
+# ============================================================
 .ipynb_checkpoints/
 *.ipynb
 
-# ── Misc ──────────────────────────────────────────────────────────────────────
+# ============================================================
+# Temporary and generated files
+# ============================================================
 *.tmp
 *.bak
 temp_balanced/
 dataset_preparation.log
-node_modules/
+coverage/
+*.lcov
+.nyc_output/
+lib-cov/
+.grunt/
+build/Release/
 
-# ── AI ────────────────────────────────────────────────────────────────────
+# ============================================================
+# Node.js / JavaScript tooling
+# ============================================================
+node_modules/
+jspm_packages/
+bower_components/
+web_modules/
+.pnp.*
+.npm/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+*.pid
+*.seed
+*.pid.lock
+*.tsbuildinfo
+*.tgz
+.yarn-integrity
+.lock-wscript
+*.lcov
+*.eslintcache
+.stylelintcache
+.node_repl_history
+
+# JavaScript framework build outputs
+.next/
+out/
+.nuxt/
+.output/
+.nitro/
+.vuepress/dist/
+.temp/
+.svelte-kit/
+.vitepress/dist/
+.vitepress/cache/
+.docusaurus/
+.serverless/
+.fusebox/
+.dynamodb/
+.firebase/
+.tern-port
+.vite/
+.astro/
+.turbo/
+.nx/cache/
+.nx/workspace-data/
+.nx/migrate-runs/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# ============================================================
+# Environment variables and secrets
+# ============================================================
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# AI / local agent configuration
+# ============================================================
 /.claude
 CLAUDE.md
 /.agent
 
-# ── Data pipeline scripts (local use only, not needed to run the model) ───────
+# ============================================================
+# Data pipeline scripts (local use only)
+# ============================================================
 scripts/download_disgust.py
 scripts/filter_dataset.py
 scripts/balance_dataset.py
